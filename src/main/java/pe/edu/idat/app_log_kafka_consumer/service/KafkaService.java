@@ -1,8 +1,8 @@
 package pe.edu.idat.app_log_kafka_consumer.service;
-import org.springframework.core.log.LogMessage;
+
+import pe.edu.idat.app_log_kafka_consumer.model.LogMessage;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
-
 
 import java.util.ArrayList;
 import java.util.List;
