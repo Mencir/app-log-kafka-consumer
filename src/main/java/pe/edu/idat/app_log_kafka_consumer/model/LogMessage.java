@@ -1,50 +1,42 @@
 package pe.edu.idat.app_log_kafka_consumer.model;
 
-
 public class LogMessage {
-    private String origen;
-    private String mensaje;
-    private String nivel;
+
+    private String message;
+    private String level;
+
 
     public LogMessage() {
     }
 
-    public LogMessage(String origen, String mensaje, String nivel) {
-        this.origen = origen;
-        this.mensaje = mensaje;
-        this.nivel = nivel;
+
+    public LogMessage(String message, String level) {
+        this.message = message;
+        this.level = level;
     }
 
-    public String getOrigen() {
-        return origen;
+
+    public String getMessage() {
+        return message;
     }
 
-    public void setOrigen(String origen) {
-        this.origen = origen;
+    public void setMessage(String message) {
+        this.message = message;
     }
 
-    public String getMensaje() {
-        return mensaje;
+    public String getLevel() {
+        return level;
     }
 
-    public void setMensaje(String mensaje) {
-        this.mensaje = mensaje;
-    }
-
-    public String getNivel() {
-        return nivel;
-    }
-
-    public void setNivel(String nivel) {
-        this.nivel = nivel;
+    public void setLevel(String level) {
+        this.level = level;
     }
 
     @Override
     public String toString() {
         return "LogMessage{" +
-                "origen='" + origen + '\'' +
-                ", mensaje='" + mensaje + '\'' +
-                ", nivel='" + nivel + '\'' +
+                "message='" + message + '\'' +
+                ", level='" + level + '\'' +
                 '}';
     }
 }
